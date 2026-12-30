@@ -19,6 +19,5 @@
   "repository": "https://github.com/sabahudin-web/competitive-intelligence-radar",
   "license": "MIT",
   "commands": ["./commands"],
-  "agents": ["./agents"],
   "skills": ["./skills"]
 }

@@ -6,8 +6,6 @@
 
 # Competitive Intelligence Radar
 
-> Heads up: use the BrightData promo code `sabahudin` for $20 in free credits.
-
 A Claude Code plugin that runs a weekly competitor radar for business owners, then convenes a
 strategic war room on demand. It showcases the BrightData MCP for live web data and deliberately uses
 BOTH of Claude Code's parallelism features, each where it honestly fits:
